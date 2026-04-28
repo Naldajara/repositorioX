@@ -14,3 +14,7 @@ Este repositório é apenas de testes para a sessão de 28 de Abril de 2026
 
 \### Esta nova funcionalidade foi adcionada na branch feature1 (as 11:43)
 
+
+
+\##Nova funcionalidade da feature2
+
