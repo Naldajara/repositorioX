@@ -20,5 +20,10 @@ Este repositório é apenas de testes para a sessão de 28 de Abril de 2026
 
 
 
+Conflito Resolvido
+
 ""NOVA LINHA DE RESTORE"""""-------- Versao na branch main\*\*\*\*
+
+""NOVA LINHA DE RESTORE""""" -------- Versão da branch Conflito\*\*\*\*\*\*\*
+
 
