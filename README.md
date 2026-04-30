@@ -18,3 +18,7 @@ Este repositório é apenas de testes para a sessão de 28 de Abril de 2026
 
 \##Nova funcionalidade da feature2
 
+
+
+""NOVA LINHA DE RESTORE"""""
+
